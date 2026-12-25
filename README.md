@@ -7,6 +7,8 @@ A C# diagnostic reader for the Cummins CM551 controller used in Dodge Ram 5.9 L 
 
 The most useful starting point is the **offline test harness**. It compiles the production source and exercises its request and frame checks without opening an adapter.
 
+For the other side of the investigation, [follow 28 pump commands from a drive](https://bender1011001.github.io/cm551-calibration-lab/). I6Pull reads named parameters. The interactive study uses a separate recording to check how the controller updated its output.
+
 ## Run the offline checks
 
 On Windows with the .NET Framework 4 compiler, run this from the repository root.
